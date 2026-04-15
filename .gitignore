@@ -1,3 +1,7 @@
+# PyCharm
+.idea/
+*.iml
+
 # Python
 __pycache__/
 *.pyc
@@ -8,19 +12,14 @@ venv/
 .venv/
 env/
 
-# API密钥和配置文件
+# API密钥
 .env
 *.key
 *.secret
-config.ini
-secrets.json
-
-# 编辑器配置文件
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # 系统文件
 .DS_Store
 Thumbs.db
+
+# 重复文件（如果决定删除子文件夹）
+medical_chatbot/
