@@ -21,6 +21,7 @@ class ChatRequest(BaseModel):
     message: str
     max_tokens: int = 500
 
+
 #5. 配置API参数
 API_KEY = os.getenv("DEEPSEEK_API_KEY")
 API_URL = "https://api.deepseek.com/v1/chat/completions"
